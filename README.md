@@ -44,13 +44,13 @@ Desarrollé la mayor parte del sistema, de punta a punta, junto a un equipo de t
 ## Stack
 
 - **Backend:** PHP
-- **Frontend:** JavaScript, HTML y CSS
+- **Frontend:** JavaScript, HTML y SCSS
 - **Base de datos:** MySQL
 - **Herramientas:** Git
 
 ## Sobre el código
 
-CobraScout es un sistema en producción con datos reales de personas, así que el código es privado. Si querés verlo en una entrevista, escribime y te lo muestro.
+El código de CobraScout es privado, ya que se trata de un producto en uso por distintas organizaciones. Si te interesa conocer más sobre su desarrollo, puedo mostrarlo en una entrevista o videollamada.
 
 ---
 
