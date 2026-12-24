@@ -20,13 +20,13 @@
 
 ## El problema
 
-Los grupos scout manejan mucha plata en poco tiempo: cuotas mensuales, campamentos, uniformes y afiliaciones. Casi siempre se hacía con recibos en papel y planillas de Excel sueltas, y saber cuánto debía cada familia era un trabajo en sí mismo.
+Los grupos scout tienen muchos movimientos de caja todos los días: cuotas mensuales, campamentos, uniformes y afiliaciones. En mi grupo lo controlábamos con un Excel y los recibos se imprimían en papel. Además de ser un gasto innecesario, eso generaba desorden en la gestión.
 
 ## La solución
 
 CobraScout centraliza todo en un sistema web: cada miembro tiene su estado de cuenta, los pagos se registran en un solo lugar y los recibos son digitales.
 
-Se lanzó en 2025 y hoy lo usan **unos 40 organismos scout de Argentina**.
+Se lanzó en 2023 y hoy lo usan **unos 40 organismos scout de Argentina**.
 
 ## Qué se puede hacer
 
